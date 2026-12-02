@@ -117,6 +117,8 @@ Sheppard Software aims to create content and games for their website with these 
 
 [**Robot Turtles:**](http://www.robotturtles.com/) Programming tabletop game for kids 4+. Play directional and special action cards to move turtles across a gameboard to the objective. Gameplay can also be altered to include functions - group multiple actions/directions in a repeatable pattern, then call that function with the function card.
 
+[**Bridge Stress Test:**](https://antgames.ai/play/bridge-stress-test/) A free browser-based physics bridge-building simulation where kids can experiment with timber, rope, iron, and steel structures. Real-time stress colours and slow-motion break replays show where loads concentrate and why spans fail across 60 levels on 5 railway lines, plus a sandbox and level editor — no sign-up or installation required.
+
 ## **Math Games and Apps**
 
 [**Cool Math Games:**](http://www.coolmath-games.com/) Coolmath.com offers "math for ages 13-100" -- explanations that are easy to grasp on topics like algebra, pre-calculus and more. The creator started his career as a math teacher, and he takes great pleasure in helping people finally understand -- and even enjoy! -- doing math.
