@@ -18,6 +18,8 @@ Sheppard Software aims to create content and games for their website with these 
 
 [**Lego Mindstorms:**](http://www.lego.com/en-us/mindstorms/learn-to-program) Discover the magic of bringing your robot to life! Complete 25 cool missions in the free EV3 programming software. Make your robot do exactly what you want it to do!
 
+[**BrickBot Study Archive:**](https://sivochka.com/lego-catalog/en/) Free catalog of 582 PDF building guides for the LEGO Education WeDo 2.0 set, sorted by theme: robots, animals, dinosaurs, space and more. The guides come from third-party authors.
+
 [**Women@NASA:**](http://women.nasa.gov/) Meet the women you want to be. This NASA site includes video interviews and biographies of NASA employees, as well as info on careers, events and outreach programs. The Department of Energy has also supported programs encouraging women in STEM fields.
 
 [**CanTEEN:**](http://canteengirl.org/) CanTEEN was developed to help girls explore STEM careers. Take a challenge (such as creating your own urban garden), play games like [“Click! Spy School”](http://clickspyschool.org/) or learn more about real-life role models.
